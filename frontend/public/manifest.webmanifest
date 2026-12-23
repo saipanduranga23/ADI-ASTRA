@@ -1,0 +1,17 @@
+{
+  "name": "ADI-ASTRA",
+  "short_name": "ASTRA",
+  "description": "Your local-first AI assistant",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0910",
+  "theme_color": "#0b0910",
+  "icons": [
+    {
+      "src": "/astra.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
